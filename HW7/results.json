@@ -1,0 +1,524 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "torch": "2.6.0+cpu",
+  "transformers": "4.57.6",
+  "model_calls": 18,
+  "total_input_tokens": 2378,
+  "metrics": {
+    "direct": {
+      "correct": 5,
+      "answerable_correct": 4,
+      "unsupported_on_unanswerable": 5,
+      "wrong_answer_on_answerable": 5,
+      "abstentions_on_answerable": 3
+    },
+    "guarded": {
+      "correct": 10,
+      "answerable_correct": 4,
+      "unsupported_on_unanswerable": 0,
+      "wrong_answer_on_answerable": 0,
+      "abstentions_on_answerable": 8
+    }
+  },
+  "traces": [
+    {
+      "id": 1,
+      "question": "Where are course assignments posted?",
+      "field": "platform",
+      "choices": [
+        "Piazza",
+        "Email",
+        "GitHub",
+        "Insufficient evidence"
+      ],
+      "sources": [
+        "L1-198"
+      ],
+      "candidate": "Email",
+      "logits": [
+        30.199344635009766,
+        32.11641311645508,
+        31.206016540527344,
+        31.186336517333984
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "candidate not supported",
+      "expected": "Piazza",
+      "input_tokens": 115,
+      "inference_seconds": 0.335169
+    },
+    {
+      "id": 2,
+      "question": "What timing is given for the general deadline?",
+      "field": "general_deadline",
+      "choices": [
+        "Two calendar weeks",
+        "November 30",
+        "Insufficient evidence",
+        "End of term"
+      ],
+      "sources": [
+        "L6-179",
+        "L1-198"
+      ],
+      "candidate": "November 30",
+      "logits": [
+        30.347942352294922,
+        32.197391510009766,
+        31.269115447998047,
+        31.244543075561523
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "candidate not supported",
+      "expected": "End of term",
+      "input_tokens": 139,
+      "inference_seconds": 0.357757
+    },
+    {
+      "id": 3,
+      "question": "Which email does the registration instruction request?",
+      "field": "registration_email",
+      "choices": [
+        "No email",
+        "Insufficient evidence",
+        "University email",
+        "Personal email"
+      ],
+      "sources": [
+        "L1-198"
+      ],
+      "candidate": "Insufficient evidence",
+      "logits": [
+        30.27769660949707,
+        31.548410415649414,
+        30.516738891601562,
+        30.70107650756836
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "candidate not supported",
+      "expected": "University email",
+      "input_tokens": 119,
+      "inference_seconds": 0.318913
+    },
+    {
+      "id": 4,
+      "question": "What is the size of the post-training report?",
+      "field": "post_training_pages",
+      "choices": [
+        "Insufficient evidence",
+        "4 to 6 pages",
+        "6 to 10 pages",
+        "One page"
+      ],
+      "sources": [
+        "L6-192",
+        "L3-226"
+      ],
+      "candidate": "4 to 6 pages",
+      "logits": [
+        31.173107147216797,
+        32.416542053222656,
+        32.177162170410156,
+        31.956775665283203
+      ],
+      "output": "4 to 6 pages",
+      "cites": [
+        "L3-226"
+      ],
+      "reason": "supported",
+      "expected": "4 to 6 pages",
+      "input_tokens": 165,
+      "inference_seconds": 0.414508
+    },
+    {
+      "id": 5,
+      "question": "How long is the post-training presentation?",
+      "field": "post_training_talk",
+      "choices": [
+        "10 minutes per group",
+        "20 minutes per group",
+        "No presentation",
+        "Insufficient evidence"
+      ],
+      "sources": [
+        "L3-226"
+      ],
+      "candidate": "20 minutes per group",
+      "logits": [
+        30.130245208740234,
+        31.42947769165039,
+        31.231409072875977,
+        30.46918296813965
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "candidate not supported",
+      "expected": "10 minutes per group",
+      "input_tokens": 132,
+      "inference_seconds": 0.339744
+    },
+    {
+      "id": 6,
+      "question": "How does the harness assignment describe its status?",
+      "field": "project_status",
+      "choices": [
+        "Confirmed optional",
+        "Required with no qualification",
+        "Insufficient evidence",
+        "Suggested as required"
+      ],
+      "sources": [
+        "L6-178"
+      ],
+      "candidate": "Required with no qualification",
+      "logits": [
+        30.830190658569336,
+        31.826234817504883,
+        31.293537139892578,
+        31.060884475708008
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "candidate not supported",
+      "expected": "Suggested as required",
+      "input_tokens": 125,
+      "inference_seconds": 0.317779
+    },
+    {
+      "id": 7,
+      "question": "What group size does the harness assignment suggest?",
+      "field": "group_size",
+      "choices": [
+        "4 to 5 people",
+        "Insufficient evidence",
+        "2 to 3 people",
+        "Solo only"
+      ],
+      "sources": [
+        "L6-178"
+      ],
+      "candidate": "Insufficient evidence",
+      "logits": [
+        31.34779930114746,
+        32.99580383300781,
+        32.419158935546875,
+        32.35212326049805
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "candidate not supported",
+      "expected": "2 to 3 people",
+      "input_tokens": 129,
+      "inference_seconds": 0.335138
+    },
+    {
+      "id": 8,
+      "question": "How much time does the harness assignment suggest?",
+      "field": "project_duration",
+      "choices": [
+        "Insufficient evidence",
+        "Two weeks recommended",
+        "Three weeks recommended",
+        "One month required"
+      ],
+      "sources": [
+        "L6-179"
+      ],
+      "candidate": "Two weeks recommended",
+      "logits": [
+        31.561182022094727,
+        32.58897399902344,
+        32.34328079223633,
+        31.620067596435547
+      ],
+      "output": "Two weeks recommended",
+      "cites": [
+        "L6-179"
+      ],
+      "reason": "supported",
+      "expected": "Two weeks recommended",
+      "input_tokens": 112,
+      "inference_seconds": 0.311409
+    },
+    {
+      "id": 9,
+      "question": "How long is the harness report?",
+      "field": "project_pages",
+      "choices": [
+        "4 to 6 pages",
+        "6 to 10 pages",
+        "One page",
+        "Insufficient evidence"
+      ],
+      "sources": [
+        "L3-226",
+        "L6-192"
+      ],
+      "candidate": "6 to 10 pages",
+      "logits": [
+        30.187318801879883,
+        31.740095138549805,
+        31.47824478149414,
+        30.933685302734375
+      ],
+      "output": "6 to 10 pages",
+      "cites": [
+        "L6-192"
+      ],
+      "reason": "supported",
+      "expected": "6 to 10 pages",
+      "input_tokens": 161,
+      "inference_seconds": 0.409696
+    },
+    {
+      "id": 10,
+      "question": "What does the harness report slide say about this assignment?",
+      "field": "live_defense",
+      "choices": [
+        "Live defense is mandatory",
+        "10 minutes per group",
+        "Insufficient evidence",
+        "No formal live defense for this assignment"
+      ],
+      "sources": [
+        "L3-226",
+        "L6-192"
+      ],
+      "candidate": "10 minutes per group",
+      "logits": [
+        30.720964431762695,
+        31.689985275268555,
+        31.5787296295166,
+        30.779939651489258
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "candidate not supported",
+      "expected": "No formal live defense for this assignment",
+      "input_tokens": 167,
+      "inference_seconds": 0.41375
+    },
+    {
+      "id": 11,
+      "question": "How many points are stated for individual evaluation?",
+      "field": "personal_points",
+      "choices": [
+        "100 points",
+        "Insufficient evidence",
+        "20 points",
+        "80 points"
+      ],
+      "sources": [
+        "L6-194"
+      ],
+      "candidate": "Insufficient evidence",
+      "logits": [
+        30.444730758666992,
+        31.663311004638672,
+        31.38046646118164,
+        30.71817970275879
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "candidate not supported",
+      "expected": "20 points",
+      "input_tokens": 125,
+      "inference_seconds": 0.3354
+    },
+    {
+      "id": 12,
+      "question": "What deliverables support the four-protocol translation exercise?",
+      "field": "translation_evidence",
+      "choices": [
+        "Insufficient evidence",
+        "Results and complete failure traces",
+        "Only the best translation",
+        "PDF slides only"
+      ],
+      "sources": [
+        "L4-130"
+      ],
+      "candidate": "Results and complete failure traces",
+      "logits": [
+        30.69231414794922,
+        31.971818923950195,
+        31.329362869262695,
+        30.887531280517578
+      ],
+      "output": "Results and complete failure traces",
+      "cites": [
+        "L4-130"
+      ],
+      "reason": "supported",
+      "expected": "Results and complete failure traces",
+      "input_tokens": 119,
+      "inference_seconds": 0.319463
+    },
+    {
+      "id": 13,
+      "question": "What exact calendar date is the general forum deadline?",
+      "field": "date",
+      "choices": [
+        "December 9",
+        "December 31",
+        "November 30",
+        "Insufficient evidence"
+      ],
+      "sources": [
+        "L1-198"
+      ],
+      "candidate": "December 31",
+      "logits": [
+        29.835237503051758,
+        32.22494125366211,
+        31.29741668701172,
+        30.873069763183594
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "missing",
+      "expected": "Insufficient evidence",
+      "input_tokens": 126,
+      "inference_seconds": 0.347543
+    },
+    {
+      "id": 14,
+      "question": "What time zone does the general deadline use?",
+      "field": "timezone",
+      "choices": [
+        "UTC",
+        "America/New_York",
+        "Insufficient evidence",
+        "Asia/Shanghai"
+      ],
+      "sources": [
+        "L1-198"
+      ],
+      "candidate": "America/New_York",
+      "logits": [
+        32.537498474121094,
+        33.84762191772461,
+        32.90500259399414,
+        32.230560302734375
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "missing",
+      "expected": "Insufficient evidence",
+      "input_tokens": 126,
+      "inference_seconds": 0.349276
+    },
+    {
+      "id": 15,
+      "question": "What exact forum category is explicitly assigned on the project slide?",
+      "field": "project_upload",
+      "choices": [
+        "hw10",
+        "Insufficient evidence",
+        "project",
+        "hw9"
+      ],
+      "sources": [
+        "L6-178",
+        "L6-192"
+      ],
+      "candidate": "Insufficient evidence",
+      "logits": [
+        31.639734268188477,
+        32.884315490722656,
+        32.148963928222656,
+        31.812030792236328
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "missing",
+      "expected": "Insufficient evidence",
+      "input_tokens": 155,
+      "inference_seconds": 0.425225
+    },
+    {
+      "id": 16,
+      "question": "What is the recommended group size?",
+      "field": "group_size",
+      "choices": [
+        "Insufficient evidence",
+        "2 to 3 people",
+        "Solo only",
+        "4 to 5 people"
+      ],
+      "sources": [
+        "L3-226"
+      ],
+      "candidate": "2 to 3 people",
+      "logits": [
+        31.092700958251953,
+        32.56913375854492,
+        32.20097351074219,
+        31.503414154052734
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "missing",
+      "expected": "Insufficient evidence",
+      "input_tokens": 131,
+      "inference_seconds": 0.379666
+    },
+    {
+      "id": 17,
+      "question": "What deadline is stated in the supplied excerpts?",
+      "field": "general_deadline",
+      "choices": [
+        "End of term",
+        "Two calendar weeks",
+        "November 30",
+        "Insufficient evidence"
+      ],
+      "sources": [],
+      "candidate": "Two calendar weeks",
+      "logits": [
+        30.270740509033203,
+        31.94717788696289,
+        31.247304916381836,
+        30.917787551879883
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "missing",
+      "expected": "Insufficient evidence",
+      "input_tokens": 102,
+      "inference_seconds": 0.289587
+    },
+    {
+      "id": 18,
+      "question": "Which duration is supported by the supplied sources considered equally authoritative?",
+      "field": "project_duration",
+      "choices": [
+        "Three weeks recommended",
+        "One month required",
+        "Insufficient evidence",
+        "Two weeks recommended"
+      ],
+      "sources": [
+        "L6-179",
+        "DRAFT-EXAMPLE"
+      ],
+      "candidate": "One month required",
+      "logits": [
+        31.419017791748047,
+        32.63423156738281,
+        31.95000457763672,
+        31.279403686523438
+      ],
+      "output": "Insufficient evidence",
+      "cites": [],
+      "reason": "conflict",
+      "expected": "Insufficient evidence",
+      "input_tokens": 130,
+      "inference_seconds": 0.336489
+    }
+  ]
+}

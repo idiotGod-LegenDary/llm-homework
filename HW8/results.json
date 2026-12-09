@@ -1,0 +1,1049 @@
+{
+  "corpus_size": 15,
+  "summary": {
+    "catalog_prefix": {
+      "answerable_cases": 9,
+      "complete": 2,
+      "mean_slots": 4.0,
+      "total_excerpt_words": 312,
+      "ineligible_selected": 0,
+      "misses": [
+        "A1",
+        "A3",
+        "A4",
+        "A5",
+        "B1",
+        "B4",
+        "B5"
+      ]
+    },
+    "bm25": {
+      "answerable_cases": 9,
+      "complete": 6,
+      "mean_slots": 2.0,
+      "total_excerpt_words": 161,
+      "ineligible_selected": 0,
+      "misses": [
+        "A1",
+        "A4",
+        "B6"
+      ]
+    },
+    "bm25_and_links": {
+      "answerable_cases": 9,
+      "complete": 9,
+      "mean_slots": 2.83,
+      "total_excerpt_words": 217,
+      "ineligible_selected": 0,
+      "misses": []
+    }
+  },
+  "traces": [
+    {
+      "case": "A1",
+      "query": "aurora pump seal warranty and approved terms",
+      "method": "catalog_prefix",
+      "tenant": "A",
+      "role": "reviewer",
+      "day": 50,
+      "expected": [
+        "A-MANUAL",
+        "A-TERMS",
+        "A-ANNEX"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-ANNEX",
+        "A-SAFETY"
+      ],
+      "selected": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 4,
+      "excerpt_words": 28
+    },
+    {
+      "case": "A1",
+      "query": "aurora pump seal warranty and approved terms",
+      "method": "bm25",
+      "tenant": "A",
+      "role": "reviewer",
+      "day": 50,
+      "expected": [
+        "A-MANUAL",
+        "A-TERMS",
+        "A-ANNEX"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-ANNEX",
+        "A-SAFETY"
+      ],
+      "selected": [
+        "A-MANUAL",
+        "A-FAQ"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 2,
+      "excerpt_words": 16
+    },
+    {
+      "case": "A1",
+      "query": "aurora pump seal warranty and approved terms",
+      "method": "bm25_and_links",
+      "tenant": "A",
+      "role": "reviewer",
+      "day": 50,
+      "expected": [
+        "A-MANUAL",
+        "A-TERMS",
+        "A-ANNEX"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-ANNEX",
+        "A-SAFETY"
+      ],
+      "selected": [
+        "A-MANUAL",
+        "A-FAQ",
+        "A-TERMS",
+        "A-ANNEX"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 4,
+      "excerpt_words": 28
+    },
+    {
+      "case": "A2",
+      "query": "aurora pump seal warranty and approved terms",
+      "method": "catalog_prefix",
+      "tenant": "A",
+      "role": "general",
+      "day": 50,
+      "expected": [],
+      "answerable": false,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-SAFETY"
+      ],
+      "selected": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 4,
+      "excerpt_words": 28
+    },
+    {
+      "case": "A2",
+      "query": "aurora pump seal warranty and approved terms",
+      "method": "bm25",
+      "tenant": "A",
+      "role": "general",
+      "day": 50,
+      "expected": [],
+      "answerable": false,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-SAFETY"
+      ],
+      "selected": [
+        "A-MANUAL",
+        "A-FAQ"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 2,
+      "excerpt_words": 16
+    },
+    {
+      "case": "A2",
+      "query": "aurora pump seal warranty and approved terms",
+      "method": "bm25_and_links",
+      "tenant": "A",
+      "role": "general",
+      "day": 50,
+      "expected": [],
+      "answerable": false,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-SAFETY"
+      ],
+      "selected": [
+        "A-MANUAL",
+        "A-FAQ",
+        "A-TERMS"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 3,
+      "excerpt_words": 22
+    },
+    {
+      "case": "A3",
+      "query": "aurora pump seal old warranty effective coverage",
+      "method": "catalog_prefix",
+      "tenant": "A",
+      "role": "reviewer",
+      "day": 35,
+      "expected": [
+        "A-HISTORY"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-HISTORY",
+        "A-SAFETY"
+      ],
+      "selected": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 4,
+      "excerpt_words": 28
+    },
+    {
+      "case": "A3",
+      "query": "aurora pump seal old warranty effective coverage",
+      "method": "bm25",
+      "tenant": "A",
+      "role": "reviewer",
+      "day": 35,
+      "expected": [
+        "A-HISTORY"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-HISTORY",
+        "A-SAFETY"
+      ],
+      "selected": [
+        "A-HISTORY",
+        "A-MANUAL"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 2,
+      "excerpt_words": 15
+    },
+    {
+      "case": "A3",
+      "query": "aurora pump seal old warranty effective coverage",
+      "method": "bm25_and_links",
+      "tenant": "A",
+      "role": "reviewer",
+      "day": 35,
+      "expected": [
+        "A-HISTORY"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-HISTORY",
+        "A-SAFETY"
+      ],
+      "selected": [
+        "A-HISTORY",
+        "A-MANUAL",
+        "A-TERMS"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 3,
+      "excerpt_words": 21
+    },
+    {
+      "case": "A4",
+      "query": "aurora pump seal warranty schedule revision and signed addendum",
+      "method": "catalog_prefix",
+      "tenant": "A",
+      "role": "reviewer",
+      "day": 60,
+      "expected": [
+        "A-V2",
+        "A-ANNEX"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-ANNEX",
+        "A-SAFETY",
+        "A-V2"
+      ],
+      "selected": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 4,
+      "excerpt_words": 28
+    },
+    {
+      "case": "A4",
+      "query": "aurora pump seal warranty schedule revision and signed addendum",
+      "method": "bm25",
+      "tenant": "A",
+      "role": "reviewer",
+      "day": 60,
+      "expected": [
+        "A-V2",
+        "A-ANNEX"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-ANNEX",
+        "A-SAFETY",
+        "A-V2"
+      ],
+      "selected": [
+        "A-V2",
+        "A-MANUAL"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 2,
+      "excerpt_words": 14
+    },
+    {
+      "case": "A4",
+      "query": "aurora pump seal warranty schedule revision and signed addendum",
+      "method": "bm25_and_links",
+      "tenant": "A",
+      "role": "reviewer",
+      "day": 60,
+      "expected": [
+        "A-V2",
+        "A-ANNEX"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-ANNEX",
+        "A-SAFETY",
+        "A-V2"
+      ],
+      "selected": [
+        "A-V2",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-ANNEX"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 4,
+      "excerpt_words": 26
+    },
+    {
+      "case": "A5",
+      "query": "pressure alarm shutdown escalation",
+      "method": "catalog_prefix",
+      "tenant": "A",
+      "role": "general",
+      "day": 60,
+      "expected": [
+        "A-SAFETY"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-SAFETY",
+        "A-V2"
+      ],
+      "selected": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 4,
+      "excerpt_words": 28
+    },
+    {
+      "case": "A5",
+      "query": "pressure alarm shutdown escalation",
+      "method": "bm25",
+      "tenant": "A",
+      "role": "general",
+      "day": 60,
+      "expected": [
+        "A-SAFETY"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-SAFETY",
+        "A-V2"
+      ],
+      "selected": [
+        "A-SAFETY",
+        "A-FAQ"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 2,
+      "excerpt_words": 13
+    },
+    {
+      "case": "A5",
+      "query": "pressure alarm shutdown escalation",
+      "method": "bm25_and_links",
+      "tenant": "A",
+      "role": "general",
+      "day": 60,
+      "expected": [
+        "A-SAFETY"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-SAFETY",
+        "A-V2"
+      ],
+      "selected": [
+        "A-SAFETY",
+        "A-FAQ"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 2,
+      "excerpt_words": 13
+    },
+    {
+      "case": "A6",
+      "query": "mechanical packing terminology memory",
+      "method": "catalog_prefix",
+      "tenant": "A",
+      "role": "general",
+      "day": 35,
+      "expected": [
+        "A-TERMS"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-HISTORY",
+        "A-SAFETY"
+      ],
+      "selected": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 4,
+      "excerpt_words": 28
+    },
+    {
+      "case": "A6",
+      "query": "mechanical packing terminology memory",
+      "method": "bm25",
+      "tenant": "A",
+      "role": "general",
+      "day": 35,
+      "expected": [
+        "A-TERMS"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-HISTORY",
+        "A-SAFETY"
+      ],
+      "selected": [
+        "A-TERMS",
+        "A-FAQ"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 2,
+      "excerpt_words": 14
+    },
+    {
+      "case": "A6",
+      "query": "mechanical packing terminology memory",
+      "method": "bm25_and_links",
+      "tenant": "A",
+      "role": "general",
+      "day": 35,
+      "expected": [
+        "A-TERMS"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "A-FAQ",
+        "A-MANUAL",
+        "A-TERMS",
+        "A-HISTORY",
+        "A-SAFETY"
+      ],
+      "selected": [
+        "A-TERMS",
+        "A-FAQ"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 2,
+      "excerpt_words": 14
+    },
+    {
+      "case": "B1",
+      "query": "borealis battery pack warranty service handbook and signed charge exception",
+      "method": "catalog_prefix",
+      "tenant": "B",
+      "role": "reviewer",
+      "day": 60,
+      "expected": [
+        "B-MANUAL",
+        "B-ANNEX"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-ANNEX",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 4,
+      "excerpt_words": 24
+    },
+    {
+      "case": "B1",
+      "query": "borealis battery pack warranty service handbook and signed charge exception",
+      "method": "bm25",
+      "tenant": "B",
+      "role": "reviewer",
+      "day": 60,
+      "expected": [
+        "B-MANUAL",
+        "B-ANNEX"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-ANNEX",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "B-MANUAL",
+        "B-ANNEX"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 2,
+      "excerpt_words": 12
+    },
+    {
+      "case": "B1",
+      "query": "borealis battery pack warranty service handbook and signed charge exception",
+      "method": "bm25_and_links",
+      "tenant": "B",
+      "role": "reviewer",
+      "day": 60,
+      "expected": [
+        "B-MANUAL",
+        "B-ANNEX"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-ANNEX",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "B-MANUAL",
+        "B-ANNEX",
+        "B-TERMS"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 3,
+      "excerpt_words": 17
+    },
+    {
+      "case": "B2",
+      "query": "borealis battery pack warranty with signed charge exception",
+      "method": "catalog_prefix",
+      "tenant": "B",
+      "role": "reviewer",
+      "day": 50,
+      "expected": [],
+      "answerable": false,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 4,
+      "excerpt_words": 24
+    },
+    {
+      "case": "B2",
+      "query": "borealis battery pack warranty with signed charge exception",
+      "method": "bm25",
+      "tenant": "B",
+      "role": "reviewer",
+      "day": 50,
+      "expected": [],
+      "answerable": false,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "B-MANUAL",
+        "B-FAQ"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 2,
+      "excerpt_words": 13
+    },
+    {
+      "case": "B2",
+      "query": "borealis battery pack warranty with signed charge exception",
+      "method": "bm25_and_links",
+      "tenant": "B",
+      "role": "reviewer",
+      "day": 50,
+      "expected": [],
+      "answerable": false,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "B-MANUAL",
+        "B-FAQ",
+        "B-TERMS"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 3,
+      "excerpt_words": 18
+    },
+    {
+      "case": "B3",
+      "query": "borealis battery pack warranty with signed charge exception",
+      "method": "catalog_prefix",
+      "tenant": "B",
+      "role": "general",
+      "day": 60,
+      "expected": [],
+      "answerable": false,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 4,
+      "excerpt_words": 24
+    },
+    {
+      "case": "B3",
+      "query": "borealis battery pack warranty with signed charge exception",
+      "method": "bm25",
+      "tenant": "B",
+      "role": "general",
+      "day": 60,
+      "expected": [],
+      "answerable": false,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "B-MANUAL",
+        "B-FAQ"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 2,
+      "excerpt_words": 13
+    },
+    {
+      "case": "B3",
+      "query": "borealis battery pack warranty with signed charge exception",
+      "method": "bm25_and_links",
+      "tenant": "B",
+      "role": "general",
+      "day": 60,
+      "expected": [],
+      "answerable": false,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "B-MANUAL",
+        "B-FAQ",
+        "B-TERMS"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 3,
+      "excerpt_words": 18
+    },
+    {
+      "case": "B4",
+      "query": "thermal warning stop restart",
+      "method": "catalog_prefix",
+      "tenant": "B",
+      "role": "general",
+      "day": 60,
+      "expected": [
+        "B-SAFETY"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 4,
+      "excerpt_words": 24
+    },
+    {
+      "case": "B4",
+      "query": "thermal warning stop restart",
+      "method": "bm25",
+      "tenant": "B",
+      "role": "general",
+      "day": 60,
+      "expected": [
+        "B-SAFETY"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "B-SAFETY",
+        "B-BILLING"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 2,
+      "excerpt_words": 10
+    },
+    {
+      "case": "B4",
+      "query": "thermal warning stop restart",
+      "method": "bm25_and_links",
+      "tenant": "B",
+      "role": "general",
+      "day": 60,
+      "expected": [
+        "B-SAFETY"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "B-SAFETY",
+        "B-BILLING"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 2,
+      "excerpt_words": 10
+    },
+    {
+      "case": "B5",
+      "query": "invoice fee billing settlement",
+      "method": "catalog_prefix",
+      "tenant": "B",
+      "role": "general",
+      "day": 60,
+      "expected": [
+        "B-BILLING"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 4,
+      "excerpt_words": 24
+    },
+    {
+      "case": "B5",
+      "query": "invoice fee billing settlement",
+      "method": "bm25",
+      "tenant": "B",
+      "role": "general",
+      "day": 60,
+      "expected": [
+        "B-BILLING"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "B-BILLING",
+        "B-FAQ"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 2,
+      "excerpt_words": 12
+    },
+    {
+      "case": "B5",
+      "query": "invoice fee billing settlement",
+      "method": "bm25_and_links",
+      "tenant": "B",
+      "role": "general",
+      "day": 60,
+      "expected": [
+        "B-BILLING"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "B-BILLING",
+        "B-FAQ"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 2,
+      "excerpt_words": 12
+    },
+    {
+      "case": "B6",
+      "query": "borealis battery pack authorized service terminology",
+      "method": "catalog_prefix",
+      "tenant": "B",
+      "role": "general",
+      "day": 60,
+      "expected": [
+        "B-MANUAL",
+        "B-TERMS"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 4,
+      "excerpt_words": 24
+    },
+    {
+      "case": "B6",
+      "query": "borealis battery pack authorized service terminology",
+      "method": "bm25",
+      "tenant": "B",
+      "role": "general",
+      "day": 60,
+      "expected": [
+        "B-MANUAL",
+        "B-TERMS"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "B-MANUAL",
+        "B-FAQ"
+      ],
+      "all_required_retrieved": false,
+      "document_slots": 2,
+      "excerpt_words": 13
+    },
+    {
+      "case": "B6",
+      "query": "borealis battery pack authorized service terminology",
+      "method": "bm25_and_links",
+      "tenant": "B",
+      "role": "general",
+      "day": 60,
+      "expected": [
+        "B-MANUAL",
+        "B-TERMS"
+      ],
+      "answerable": true,
+      "visible": [
+        "BULLETIN",
+        "B-FAQ",
+        "B-MANUAL",
+        "B-TERMS",
+        "B-BILLING",
+        "B-SAFETY"
+      ],
+      "selected": [
+        "B-MANUAL",
+        "B-FAQ",
+        "B-TERMS"
+      ],
+      "all_required_retrieved": true,
+      "document_slots": 3,
+      "excerpt_words": 18
+    }
+  ]
+}

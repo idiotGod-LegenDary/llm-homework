@@ -6,6 +6,10 @@
 |---|---|---|
 | A3 | 人民日报语料清洗、KenLM 2/3/5-gram 训练与续写 | [A3/README.md](A3/README.md) |
 | HW2 | Gensim Word2Vec / FastText 表示学习与官方 fastText 新闻分类 | [HW2/README.md](HW2/README.md) |
+| HW4 | 通勤路线在线学习的偏好回放实验 | [说明与复现](HW4/README.md) |
+| HW5 | 后训练技术演进、TRL 源码分析与奖励错配实验 | [说明与复现](HW5/README.md) · [完整报告 PDF](HW5/report.pdf) |
+| HW7 | 课程规则问答的本地模型与证据校验对照 | [说明与复现](HW7/README.md) |
+| HW8 | 企业知识服务的证据召回与文档链接对照 | [说明与复现](HW8/README.md) |
 
 A3 包含 9 次训练、验证和测试评测，以及 30 条参数化续写。
 

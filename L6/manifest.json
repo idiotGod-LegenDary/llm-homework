@@ -1,0 +1,38 @@
+{
+  "source": {
+    "repository": "https://github.com/earendil-works/pi",
+    "version": "1.6.0",
+    "commit": "faac585884ae2c013a6b1400f3e9e77f10b34bac",
+    "archive_sha256": "15da06bddd151f9e086cc0aa453020e295587b8e9f275a3d168cd32ca8c575cd",
+    "agent_loop_sha256": "a2c7dc92644bae8655a263e1f5b6ecca6a0d3057002f978e709ed27ec8dd5a92",
+    "lockfile_sha256": "c4d229ab0a1a17106c4d570f18e8406762cf0c706c21c4d07d91167d16ef535a"
+  },
+  "environment": {
+    "os": "Windows",
+    "node": "24.22.3",
+    "npm": "9.6.7",
+    "vitest": "4.1.12",
+    "install": "npm ci --ignore-scripts --no-audit --no-fund"
+  },
+  "command": "run.ps1 -PiRoot <Pi snapshot> -OutputDir trace",
+  "checks": {
+    "upstream_tests_passed": 40,
+    "course_tests_passed": 6,
+    "model_tool_requests": 8,
+    "baseline_receipts": 4,
+    "patched_receipts": 8,
+    "external_model_calls": 0
+  },
+  "artifacts_sha256": {
+    "fixtures/baseline.ts": "9fe3a8b5f623c5607da2641b77b69945a1fe1dc8bb87a890724702526a6561a7",
+    "fixtures/audit.ts": "03116b84d5c57a9f6166a4468302473c7eeee288a61533fed37381e510d09dc1",
+    "fixtures/scenarios.json": "f52d72eaaf7eb8dde5fe0cce4cdab0660697fc190e76f6056c8bf3bc9595b695",
+    "fixtures/audit.test.ts": "9ffe8331d6c1b3afa2ce26ac419f3669c557ca6b5f401a9fbed0848c221a2e2c",
+    "audit.patch": "b295e6e32489732d19824328a08e59348c083990c64f3a07b7ea0b8ff778cf26",
+    "trace/tool-audit.json": "5866b51083898e868608b73d928f2351d13ba5f3c67537631534af0827995efa",
+    "trace/vitest.txt": "ef78f592bdc054f082cdd86aadc859d813b353abb5251ebe62a32e52684dcf7e",
+    "run.ps1": "a397d82d140bf909874f9b7aa89f09b62948bd5d76bc060fe23798973da38793",
+    "report.pdf": "ec8b05531a84f142365518e66ce55d5edb8ac4be658aa314eabef53829e6a46a",
+    "report.md": "04b4c02acad226c38dba8b377997fe23d56d398fd94ebf018855f6f60c8b54f1"
+  }
+}

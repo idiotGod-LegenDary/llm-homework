@@ -1,0 +1,8 @@
+[
+  {"name":"success-sequential","mode":"sequential","calls":[{"id":"good","args":{"value":"draft"},"executed":true,"isError":false}],"hookIds":["good"],"writes":["draft"]},
+  {"name":"missing-sequential","mode":"sequential","calls":[{"id":"missing","args":{},"executed":false,"isError":true}],"hookIds":[],"writes":[]},
+  {"name":"missing-parallel","mode":"parallel","calls":[{"id":"missing","args":{},"executed":false,"isError":true}],"hookIds":[],"writes":[]},
+  {"name":"execution-error","mode":"sequential","calls":[{"id":"failure","args":{"value":"unavailable"},"executed":true,"isError":true}],"hookIds":["failure"],"writes":[]},
+  {"name":"mixed-parallel","mode":"parallel","calls":[{"id":"good","args":{"value":"draft"},"executed":true,"isError":false},{"id":"missing","args":{},"executed":false,"isError":true}],"hookIds":["good"],"writes":["draft"]},
+  {"name":"mixed-parallel-missing-first","mode":"parallel","calls":[{"id":"missing","args":{},"executed":false,"isError":true},{"id":"good","args":{"value":"draft"},"executed":true,"isError":false}],"hookIds":["good"],"writes":["draft"]}
+]

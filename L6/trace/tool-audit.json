@@ -1,0 +1,336 @@
+[
+  {
+    "name": "success-sequential",
+    "mode": "sequential",
+    "calls": [
+      "good"
+    ],
+    "writes": [
+      "draft"
+    ],
+    "responses": 2,
+    "baseline": [
+      {
+        "id": "good",
+        "tool": "record_draft",
+        "isError": false,
+        "executed": true
+      }
+    ],
+    "patched": [
+      {
+        "id": "good",
+        "tool": "record_draft",
+        "isError": false,
+        "executed": true
+      }
+    ],
+    "toolResults": [
+      {
+        "id": "good",
+        "isError": false,
+        "executed": true
+      }
+    ],
+    "trace": [
+      {
+        "type": "tool_execution_start",
+        "id": "good"
+      },
+      {
+        "type": "tool_execution_end",
+        "id": "good",
+        "isError": false,
+        "executed": true
+      },
+      {
+        "type": "tool_result_message_end",
+        "id": "good",
+        "isError": false
+      }
+    ]
+  },
+  {
+    "name": "missing-sequential",
+    "mode": "sequential",
+    "calls": [],
+    "writes": [],
+    "responses": 2,
+    "baseline": [],
+    "patched": [
+      {
+        "id": "missing",
+        "tool": "record_draft",
+        "isError": true,
+        "executed": false
+      }
+    ],
+    "toolResults": [
+      {
+        "id": "missing",
+        "isError": true,
+        "executed": false
+      }
+    ],
+    "trace": [
+      {
+        "type": "tool_execution_start",
+        "id": "missing"
+      },
+      {
+        "type": "tool_execution_end",
+        "id": "missing",
+        "isError": true,
+        "executed": false
+      },
+      {
+        "type": "tool_result_message_end",
+        "id": "missing",
+        "isError": true
+      }
+    ]
+  },
+  {
+    "name": "missing-parallel",
+    "mode": "parallel",
+    "calls": [],
+    "writes": [],
+    "responses": 2,
+    "baseline": [],
+    "patched": [
+      {
+        "id": "missing",
+        "tool": "record_draft",
+        "isError": true,
+        "executed": false
+      }
+    ],
+    "toolResults": [
+      {
+        "id": "missing",
+        "isError": true,
+        "executed": false
+      }
+    ],
+    "trace": [
+      {
+        "type": "tool_execution_start",
+        "id": "missing"
+      },
+      {
+        "type": "tool_execution_end",
+        "id": "missing",
+        "isError": true,
+        "executed": false
+      },
+      {
+        "type": "tool_result_message_end",
+        "id": "missing",
+        "isError": true
+      }
+    ]
+  },
+  {
+    "name": "execution-error",
+    "mode": "sequential",
+    "calls": [
+      "failure"
+    ],
+    "writes": [],
+    "responses": 2,
+    "baseline": [
+      {
+        "id": "failure",
+        "tool": "record_draft",
+        "isError": true,
+        "executed": true
+      }
+    ],
+    "patched": [
+      {
+        "id": "failure",
+        "tool": "record_draft",
+        "isError": true,
+        "executed": true
+      }
+    ],
+    "toolResults": [
+      {
+        "id": "failure",
+        "isError": true,
+        "executed": true
+      }
+    ],
+    "trace": [
+      {
+        "type": "tool_execution_start",
+        "id": "failure"
+      },
+      {
+        "type": "tool_execution_end",
+        "id": "failure",
+        "isError": true,
+        "executed": true
+      },
+      {
+        "type": "tool_result_message_end",
+        "id": "failure",
+        "isError": true
+      }
+    ]
+  },
+  {
+    "name": "mixed-parallel",
+    "mode": "parallel",
+    "calls": [
+      "good"
+    ],
+    "writes": [
+      "draft"
+    ],
+    "responses": 2,
+    "baseline": [
+      {
+        "id": "good",
+        "tool": "record_draft",
+        "isError": false,
+        "executed": true
+      }
+    ],
+    "patched": [
+      {
+        "id": "missing",
+        "tool": "record_draft",
+        "isError": true,
+        "executed": false
+      },
+      {
+        "id": "good",
+        "tool": "record_draft",
+        "isError": false,
+        "executed": true
+      }
+    ],
+    "toolResults": [
+      {
+        "id": "good",
+        "isError": false,
+        "executed": true
+      },
+      {
+        "id": "missing",
+        "isError": true,
+        "executed": false
+      }
+    ],
+    "trace": [
+      {
+        "type": "tool_execution_start",
+        "id": "good"
+      },
+      {
+        "type": "tool_execution_start",
+        "id": "missing"
+      },
+      {
+        "type": "tool_execution_end",
+        "id": "missing",
+        "isError": true,
+        "executed": false
+      },
+      {
+        "type": "tool_execution_end",
+        "id": "good",
+        "isError": false,
+        "executed": true
+      },
+      {
+        "type": "tool_result_message_end",
+        "id": "good",
+        "isError": false
+      },
+      {
+        "type": "tool_result_message_end",
+        "id": "missing",
+        "isError": true
+      }
+    ]
+  },
+  {
+    "name": "mixed-parallel-missing-first",
+    "mode": "parallel",
+    "calls": [
+      "good"
+    ],
+    "writes": [
+      "draft"
+    ],
+    "responses": 2,
+    "baseline": [
+      {
+        "id": "good",
+        "tool": "record_draft",
+        "isError": false,
+        "executed": true
+      }
+    ],
+    "patched": [
+      {
+        "id": "missing",
+        "tool": "record_draft",
+        "isError": true,
+        "executed": false
+      },
+      {
+        "id": "good",
+        "tool": "record_draft",
+        "isError": false,
+        "executed": true
+      }
+    ],
+    "toolResults": [
+      {
+        "id": "missing",
+        "isError": true,
+        "executed": false
+      },
+      {
+        "id": "good",
+        "isError": false,
+        "executed": true
+      }
+    ],
+    "trace": [
+      {
+        "type": "tool_execution_start",
+        "id": "missing"
+      },
+      {
+        "type": "tool_execution_end",
+        "id": "missing",
+        "isError": true,
+        "executed": false
+      },
+      {
+        "type": "tool_execution_start",
+        "id": "good"
+      },
+      {
+        "type": "tool_execution_end",
+        "id": "good",
+        "isError": false,
+        "executed": true
+      },
+      {
+        "type": "tool_result_message_end",
+        "id": "missing",
+        "isError": true
+      },
+      {
+        "type": "tool_result_message_end",
+        "id": "good",
+        "isError": false
+      }
+    ]
+  }
+]

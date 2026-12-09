@@ -1,0 +1,8 @@
+RUN  v4.1.12 [Pi snapshot]/packages/agent
+
+··············································
+
+ Test Files  2 passed (2)
+      Tests  46 passed (46)
+   Start at  17:26:57
+   Duration  1.52s (transform 1.18s, setup 0ms, import 1.45s, tests 411ms, environment 0ms)
